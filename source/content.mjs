@@ -527,3 +527,8 @@ export const QUIZ=[
 ["A child was scratched by a stray dog. It barely bled.",["Put garlic on it","Wash 15 minutes, then rabies vaccine the same day","Watch the dog for two weeks"],1,"A scratch can carry rabies. Wash and vaccinate."],
 ["An airless sprayer leaves a pinhole in a painter's finger. It hardly hurts.",["Wash it and keep working","Go to an emergency room now and ask for a hand surgeon","Go tomorrow if it swells"],1,"Paint is deep under the skin. After about 6 hours the risk of losing the finger rises."],
 ["A finger is cut off. You have a bag and ice.",["Put the finger straight on ice","Soak it in water","Damp cloth, sealed bag, then over ice"],2,"Direct ice or soaking damages it."]];
+
+// Pictures for the topics from the war-zone books. "name:3" puts a different number on the pin, to match that topic's steps.
+const PIC={awake:["pinch"],many:["many"],groin:["groin"],airway:["lean","jaw"],shock:["shock"],neck:["neck"],gun:["gunmap"],eye:["eyecup:3"],infect:["infect"],blast:["eyecup:4"],mine:["mine"],gas:["gas"],card:["card"],move:["drag","roll","board"],post:["post"]};
+for(const g of GROUPS)for(const t of g[1])if(PIC[t.id]){[t.fig,...t.figs]=PIC[t.id];if(!t.figs.length)delete t.figs;delete PIC[t.id]}
+if(Object.keys(PIC).length)throw new Error("no topic for "+Object.keys(PIC));
