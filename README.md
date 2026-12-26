@@ -1,6 +1,17 @@
 # Field first aid manual
 
-First aid steps for one rescuer with little training, little signal and no ambulance close by. It was written for a remote area in the Philippines and also covers injuries in painting work.
+> [!WARNING]
+> **This is not an official first aid manual.** It was made out of need, in the field, by someone with no medical training, with help from an AI. No doctor has reviewed it.
+>
+> - No government, hospital, Red Cross or Red Crescent society, health agency or training body wrote, approved or endorsed it. Naming a source means the text was compared with it, not that the source agrees.
+> - It can be wrong, incomplete or out of date, and some steps can cause harm if they are done badly or on the wrong person.
+> - Call emergency services first. Use this only until trained help takes over. If a doctor, medic, first aid instructor or emergency operator tells you something different, do what they say.
+> - It is not medical advice. It doesn't replace a doctor or a hands-on first aid course.
+> - It comes with no guarantee. You use it at your own risk. Laws on giving first aid differ from place to place.
+>
+> If you share, print or translate this manual, keep this warning with it.
+
+First aid steps for one rescuer with little training, little signal and no ambulance close by. It was put together in December 2026 in a remote part of the Philippines, where hurt people came for help and trained care was far away. It also covers injuries in painting work.
 
 **If someone is hurt now, call emergency services first: 911 in the Philippines and the US.**
 
@@ -32,7 +43,7 @@ node page.mjs pdf                          # writes print.html, to print to PDF 
 python3 tr/check.py es pt ru ja ko hi ar   # compares numbers with the English
 ```
 
-The English text is in `content.mjs` and `ui.mjs`. Each file in `tr/` holds the same lines in the same order. After changing the English, run `node extract.mjs` and update every language.
+The English text is in `content.mjs` and `ui.mjs`. Each file in `tr/` holds the same lines in the same order. The warning text is the last block in `ui.mjs`; new lines go before it. After changing the English, run `node extract.mjs` and update every language.
 
 ## Sources
 
